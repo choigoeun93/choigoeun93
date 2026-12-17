@@ -19,6 +19,7 @@
 ## 🏆 Awards
 |-|Prize|Date|
 |------|---|---|
+|MBC 창사 65주년 기념 포상 |우수상|December , 2026|
 |MBC 인프라본부 |격려상|April , 2024|
 |HSAd Data Driven Marketing Competition|1st Prize|July , 2022|
 |LG E-Commerce 산학협력 프로그램 |1st Prize|December , 2021|
